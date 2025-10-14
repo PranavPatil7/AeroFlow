@@ -1,4 +1,4 @@
-# MLOps with Docker and Jenkins: Automating Machine Learning Pipelines
+# AeroFLow MLOps Pipeline - Automated Model Deployment with Docker and Jenkins
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/86348959/134908631-2f6c75a5-eef8-45b6-ad2d-2f94cac7a83a.png" />
@@ -402,13 +402,6 @@ You can now play with it: try making a commit in Github and see how every step g
 :ledger: NOTE: In order to see the output of each step, select the step, click on the first number in the Build section at the bottom left and select Console Output. For the last step, you should see the validation and test accuracy.
 
 I hope you have learned a lot! Thanks for reading!
-
-
-# References
-
-[Docker for Machine Learning – Part III](https://mlinproduction.com/docker-for-ml-part-3/)
-
-[From DevOps to MLOPS: Integrate Machine Learning Models using Jenkins and Docker](https://towardsdatascience.com/from-devops-to-mlops-integrate-machine-learning-models-using-jenkins-and-docker-79034dbedf1)
 
 
 
